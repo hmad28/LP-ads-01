@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Hammad Studio — Website Profesional untuk Bisnis Anda</title>
+  <meta name="description" content="Website modern, responsive, dan siap online mulai Rp499.000, sudah termasuk Domain .COM, Fast Hosting & SSL. Konsultasi santai via WhatsApp." />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            cobalt: '#023E8A',       // Primary Brand
+            cobaltDark: '#002855',   // Deep Cobalt
+            lime: '#D7FE3F',         // Attention Color (CTA & Highlights)
+            limeHover: '#C6EE2E',    // Lime Hover
+            navy: '#051A2D',         // Dark Navy Text & Containers
+            navyLight: '#0B2540',    // Secondary Dark Navy
+            softBg: '#EDF4FC',       // Clean Soft Background
+          },
+          boxShadow: {
+            'lime-glow': '0 4px 20px rgba(215, 254, 63, 0.45)',
+            'cobalt-glow': '0 10px 30px rgba(2, 62, 138, 0.15)',
+            'card': '0 2px 10px rgba(5, 26, 45, 0.05), 0 1px 3px rgba(5, 26, 45, 0.03)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      background-color: #E2EBF5;
+    }
+    .wa-bubble-client {
+      background-color: #ffffff;
+      border-radius: 14px 14px 14px 2px;
+      box-shadow: 0 1px 3px rgba(5,26,45,0.08);
+    }
+    .wa-bubble-studio {
+      background-color: #DCF8C6;
+      border-radius: 14px 14px 2px 14px;
+      box-shadow: 0 1px 3px rgba(5,26,45,0.08);
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="text-navy font-sans antialiased selection:bg-lime selection:text-navy flex justify-center min-h-screen">
+
+  <!-- ==================================================== -->
+  <!-- MOBILE CONTAINER (Max 440px — 100% Dedicated Viewport) -->
+  <!-- ==================================================== -->
+  <main class="w-full max-w-[440px] bg-white min-h-screen shadow-2xl relative pb-20 overflow-x-hidden border-x border-slate-200">
+
+    <!-- 1. COMPACT HEADER (Clean Logo Resmi) -->
+    <header class="px-4 py-2.5 flex items-center justify-between border-b border-slate-100 bg-white/95 backdrop-blur-md sticky top-0 z-40">
+      <div class="flex items-center">
+        <img src="assets/images/logo-section-6.png" alt="Hammad Studio" class="h-8 max-h-8 w-auto object-contain" />
+      </div>
+
+      <a href="#" data-wa="nav" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-softBg hover:bg-slate-200 text-cobalt text-xs font-bold transition-all active:scale-95 border border-slate-200">
+        <i data-lucide="message-circle" class="w-3.5 h-3.5 text-cobalt"></i>
+        <span>WhatsApp</span>
+      </a>
+    </header>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 1: HERO -->
+    <!-- ==================================================== -->
+    <section class="pt-4 pb-2 bg-gradient-to-b from-softBg via-white to-white text-center">
+      
+      <div class="px-4">
+        <!-- Promo Badge -->
+        <div class="inline-flex items-center gap-1 px-3 py-0.5 rounded-full bg-white border border-cobalt/20 text-cobalt text-[10px] font-extrabold mb-2 shadow-sm">
+          <span class="w-1.5 h-1.5 rounded-full bg-lime border border-navy/30 animate-ping"></span>
+          <span>PROMO • Mulai Rp499.000</span>
+        </div>
+
+        <!-- Headline Besar -->
+        <h1 class="text-[24px] sm:text-[26px] font-black tracking-tight text-navy leading-[1.2] mb-1.5">
+          Website Profesional untuk Bisnis Anda
+        </h1>
+
+        <!-- Subheadline Singkat -->
+        <p class="text-xs text-slate-600 leading-relaxed max-w-xs mx-auto mb-2.5 font-medium">
+          Bikin bisnis terlihat lebih profesional, terpercaya, dan siap ditemukan online.
+        </p>
+
+        <!-- Bullet Trust -->
+        <div class="flex items-center justify-center gap-2 text-[11px] font-bold text-slate-700 mb-3">
+          <span class="text-emerald-700">✓ Domain .COM</span>
+          <span>•</span>
+          <span class="text-emerald-700">✓ Hosting</span>
+          <span>•</span>
+          <span class="text-emerald-700">✓ Mobile Friendly</span>
+        </div>
+
+        <!-- TOMBOL CTA UTAMA (Lime Full-Width) -->
+        <a href="#" data-wa="hero" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-lime hover:bg-limeHover text-navy font-black text-xs shadow-lime-glow active:scale-[0.98] transition-all mb-1.5">
+          <i data-lucide="message-circle" class="w-4 h-4 text-navy"></i>
+          <span>Konsultasi Gratis via WhatsApp</span>
+        </a>
+
+        <!-- Friction-Killer Note -->
+        <p class="text-[11px] text-slate-500 font-medium mb-3">
+          Belum siap order? Konsultasi dulu juga boleh.
+        </p>
+      </div>
+
+      <!-- FULL-WIDTH HERO IMAGE CAROUSEL (Slide / Klik Direct ke WA) -->
+      <div class="relative w-full select-none">
+        <div 
+          id="heroSliderTrackContainer"
+          class="relative w-full overflow-hidden bg-slate-900 border-y border-slate-200 cursor-pointer"
+          onclick="openWhatsApp('hero_image')"
+        >
+          <!-- Sliding Track -->
+          <div 
+            id="heroSlideTrack" 
+            class="flex transition-transform duration-500 ease-out will-change-transform items-center"
+            style="transform: translateX(0%);"
+          >
+            <div class="w-full flex-shrink-0">
+              <img src="assets/images/hero-1.png" alt="Website Mockup 1" class="w-full h-auto block" loading="eager" />
+            </div>
+            <div class="w-full flex-shrink-0">
+              <img src="assets/images/hero-2.png" alt="Website Mockup 2" class="w-full h-auto block" loading="lazy" />
+            </div>
+            <div class="w-full flex-shrink-0">
+              <img src="assets/images/hero-3.png" alt="Website Mockup 3" class="w-full h-auto block" loading="lazy" />
+            </div>
+            <div class="w-full flex-shrink-0">
+              <img src="assets/images/hero-4.png" alt="Website Mockup 4" class="w-full h-auto block" loading="lazy" />
+            </div>
+            <div class="w-full flex-shrink-0">
+              <img src="assets/images/hero-5.png" alt="Website Mockup 5" class="w-full h-auto block" loading="lazy" />
+            </div>
+          </div>
+
+          <!-- Subtle Swipe & Click Hint -->
+          <div class="absolute bottom-2 right-2.5 bg-black/60 backdrop-blur-sm text-white text-[8px] font-bold px-2 py-0.5 rounded-full flex items-center gap-1 pointer-events-none">
+            <i data-lucide="chevrons-left-right" class="w-2.5 h-2.5 text-lime"></i>
+            <span>Geser / Klik WA</span>
+          </div>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="flex items-center justify-center gap-1.5 mt-2">
+          <button onclick="goToHeroSlide(0)" aria-label="Slide 1" class="w-2 h-2 rounded-full bg-cobalt ring-2 ring-cobalt/30 transition-all hero-slider-dot"></button>
+          <button onclick="goToHeroSlide(1)" aria-label="Slide 2" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all hero-slider-dot"></button>
+          <button onclick="goToHeroSlide(2)" aria-label="Slide 3" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all hero-slider-dot"></button>
+          <button onclick="goToHeroSlide(3)" aria-label="Slide 4" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all hero-slider-dot"></button>
+          <button onclick="goToHeroSlide(4)" aria-label="Slide 5" class="w-2 h-2 rounded-full bg-slate-300 hover:bg-slate-400 transition-all hero-slider-dot"></button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 2: PROBLEM (4 Bullet Pendek) -->
+    <!-- ==================================================== -->
+    <section class="px-4 py-5 bg-slate-50 border-y border-slate-200 text-left">
+      <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
+        <h2 class="text-sm font-black text-navy mb-2.5 leading-snug">
+          Bisnis bagus, tapi belum terlihat profesional online?
+        </h2>
+        
+        <ul class="space-y-1.5 text-xs font-semibold text-slate-700 mb-3">
+          <li class="flex items-start gap-2">
+            <span class="text-rose-500 font-bold text-sm leading-none">✕</span>
+            <span>Belum punya website resmi</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-rose-500 font-bold text-sm leading-none">✕</span>
+            <span>Customer cuma diarahkan ke WA / Instagram</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-rose-500 font-bold text-sm leading-none">✕</span>
+            <span>Informasi bisnis tersebar dan kurang rapi</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-rose-500 font-bold text-sm leading-none">✕</span>
+            <span>Kompetitor terlihat lebih meyakinkan</span>
+          </li>
+        </ul>
+
+        <div class="pt-2 border-t border-slate-100 flex items-center gap-1.5 text-xs font-bold text-cobalt">
+          <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-600 flex-shrink-0"></i>
+          <span>Kami bantu rapikan semuanya dalam satu website.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 3: BENEFIT (Sudah Lengkap — 6 Icon Scan Cepat) -->
+    <!-- ==================================================== -->
+    <section class="px-4 py-5 bg-white text-center">
+      <div class="mb-3">
+        <span class="text-[10px] font-bold uppercase tracking-widest text-cobalt block mb-0.5">Fitur & Fasilitas</span>
+        <h2 class="text-base font-black text-navy">Sudah Lengkap.</h2>
+      </div>
+
+      <!-- 6 Clean Icon Grid (Tanpa Paragraf Panjang) -->
+      <div class="grid grid-cols-2 gap-2 text-left">
+        
+        <div class="p-2.5 rounded-xl bg-softBg border border-slate-200 flex items-center gap-2">
+          <span class="text-base">🌐</span>
+          <span class="text-xs font-extrabold text-navy">Domain .COM</span>
+        </div>
+
+        <div class="p-2.5 rounded-xl bg-softBg border border-slate-200 flex items-center gap-2">
+          <span class="text-base">📱</span>
+          <span class="text-xs font-extrabold text-navy">Mobile Friendly</span>
+        </div>
+
+        <div class="p-2.5 rounded-xl bg-softBg border border-slate-200 flex items-center gap-2">
+          <span class="text-base">⚡</span>
+          <span class="text-xs font-extrabold text-navy">Cepat & Modern</span>
+        </div>
+
+        <div class="p-2.5 rounded-xl bg-softBg border border-slate-200 flex items-center gap-2">
+          <span class="text-base">🔎</span>
+          <span class="text-xs font-extrabold text-navy">Basic SEO</span>
+        </div>
+
+        <div class="p-2.5 rounded-xl bg-softBg border border-slate-200 flex items-center gap-2">
+          <span class="text-base">💬</span>
+          <span class="text-xs font-extrabold text-navy">WhatsApp Integration</span>
+        </div>
+
+        <div class="p-2.5 rounded-xl bg-softBg border border-slate-200 flex items-center gap-2">
+          <span class="text-base">🔒</span>
+          <span class="text-xs font-extrabold text-navy">Hosting + SSL</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 4: PORTFOLIO / SHOWCASE PROJECT -->
+    <!-- (Gambar Full-Width Berurutan Tanpa Gap / Tempel) -->
+    <!-- ==================================================== -->
+    <section id="portfolio" class="pt-5 pb-0 bg-slate-900 text-white text-center">
+      <div class="px-4 mb-3">
+        <span class="text-[10px] font-bold uppercase tracking-widest text-lime block mb-0.5">Portofolio</span>
+        <h2 class="text-base font-black text-white">Lihat Hasilnya</h2>
+        <p class="text-[11px] text-slate-400">Sentuh gambar untuk langsung konsultasi via WhatsApp</p>
+      </div>
+
+      <!-- STACK GAMBAR FULL WIDTH TANPA GAP (TEMPEL) -->
+      <div class="w-full flex flex-col gap-0 border-y border-slate-800 cursor-pointer" onclick="openWhatsApp('portfolio')">
+        <img src="assets/images/showcase-1.png" alt="Showcase Project 1" class="w-full h-auto block" loading="lazy" />
+        <img src="assets/images/showcase-2.png" alt="Showcase Project 2" class="w-full h-auto block" loading="lazy" />
+        <img src="assets/images/showcase-3.png" alt="Showcase Project 3" class="w-full h-auto block" loading="lazy" />
+        <img src="assets/images/showcase-4.png" alt="Showcase Project 4" class="w-full h-auto block" loading="lazy" />
+        <img src="assets/images/showcase-5.png" alt="Showcase Project 5" class="w-full h-auto block" loading="lazy" />
+        <img src="assets/images/showcase-6.png" alt="Showcase Project 6" class="w-full h-auto block" loading="lazy" />
+        <img src="assets/images/showcase-7.png" alt="Showcase Project 7" class="w-full h-auto block" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 5: OFFER (Harga Mulai Rp499k) -->
+    <!-- ==================================================== -->
+    <section id="pricing" class="px-4 py-5 bg-white">
+      <div class="rounded-3xl border-2 border-cobalt bg-gradient-to-b from-softBg to-white p-5 shadow-cobalt-glow text-left relative overflow-hidden">
+        
+        <div class="flex items-center justify-between mb-1">
+          <span class="text-xs font-black text-cobalt uppercase tracking-wider">Website Profesional</span>
+          <span class="text-[9px] bg-cobalt text-lime font-black px-2 py-0.5 rounded-full uppercase">Include Domain</span>
+        </div>
+
+        <div class="mb-3">
+          <span class="text-xs text-slate-500 font-bold">Mulai</span>
+          <div class="text-3xl font-black text-navy tracking-tight leading-none mt-0.5">
+            Rp499.000
+          </div>
+        </div>
+
+        <!-- Checklist Offer Ringkas -->
+        <ul class="space-y-1.5 text-xs font-bold text-slate-700 mb-4">
+          <li class="flex items-center gap-2">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-cobalt flex-shrink-0"></i>
+            <span>Desain modern</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-cobalt flex-shrink-0"></i>
+            <span>Domain .COM 1 tahun</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-cobalt flex-shrink-0"></i>
+            <span>Hosting + SSL</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-cobalt flex-shrink-0"></i>
+            <span>Mobile Friendly</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-cobalt flex-shrink-0"></i>
+            <span>Basic SEO</span>
+          </li>
+          <li class="flex items-center gap-2">
+            <i data-lucide="check" class="w-3.5 h-3.5 text-cobalt flex-shrink-0"></i>
+            <span>Revisi</span>
+          </li>
+        </ul>
+
+        <!-- Tombol Pesan -->
+        <a href="#" data-wa="promo" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-cobalt hover:bg-cobaltDark text-white font-extrabold text-xs shadow-md active:scale-95 transition-all mb-2.5">
+          <span>Buat Website Saya →</span>
+        </a>
+
+        <p class="text-[10px] text-slate-500 text-center leading-relaxed">
+          Butuh dashboard, CMS, booking atau e-commerce? Bisa konsultasi kebutuhan terlebih dahulu.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 6: TRUST (Testimoni Singkat 5-Star) -->
+    <!-- ==================================================== -->
+    <section class="px-4 py-5 bg-slate-50 border-y border-slate-200 text-center">
+      <div class="mb-3">
+        <span class="text-[10px] font-bold uppercase tracking-widest text-cobalt block mb-0.5">Trust & Review</span>
+        <h2 class="text-base font-black text-navy">Dipercaya untuk Berbagai Bisnis</h2>
+      </div>
+
+      <div class="space-y-2 text-left">
+        <!-- Testi 1 -->
+        <div class="p-3 rounded-2xl bg-white border border-slate-200 shadow-sm">
+          <div class="text-amber-400 text-xs mb-1">★★★★★</div>
+          <p class="text-xs text-slate-700 font-medium italic mb-1.5">
+            “Komunikasinya cepat dan hasil websitenya sesuai kebutuhan kami.”
+          </p>
+          <p class="text-[10px] font-extrabold text-navy">
+            — Hendra, <span class="text-slate-500 font-normal">AutoDrive Rental VIP</span>
+          </p>
+        </div>
+
+        <!-- Testi 2 -->
+        <div class="p-3 rounded-2xl bg-white border border-slate-200 shadow-sm">
+          <div class="text-amber-400 text-xs mb-1">★★★★★</div>
+          <p class="text-xs text-slate-700 font-medium italic mb-1.5">
+            “Pengerjaan rapi dan langsung siap dipakai buat iklan Meta. Rekomen!”
+          </p>
+          <p class="text-[10px] font-extrabold text-navy">
+            — H. Fauzi, <span class="text-slate-500 font-normal">Sahabat Qolbu Travel</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================== -->
+    <!-- SECTION 7: FINAL CLOSING CTA -->
+    <!-- ==================================================== -->
+    <section class="px-4 py-7 bg-navy text-white text-center">
+      <div class="max-w-xs mx-auto">
+        <h2 class="text-base font-black text-white leading-tight mb-1">
+          Bisnis Anda Siap Punya Website Profesional?
+        </h2>
+        
+        <p class="text-xs text-slate-300 mb-3.5">
+          Mulai <strong>Rp499.000</strong> • Sudah termasuk <strong>Domain .COM</strong>
+        </p>
+
+        <!-- Big Lime CTA Button -->
+        <a href="#" data-wa="final" class="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-lime hover:bg-limeHover text-navy font-black text-xs shadow-lime-glow active:scale-95 transition-all">
+          <i data-lucide="message-circle" class="w-4 h-4 text-navy"></i>
+          <span>Konsultasi Gratis via WhatsApp</span>
+        </a>
+
+        <!-- Friction-Killer -->
+        <p class="text-[11px] text-slate-400 font-medium mt-2.5">
+          Konsultasi dulu, tidak harus langsung order.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="px-4 py-4 text-center text-[10px] text-slate-400 border-t border-slate-200 bg-white flex flex-col items-center justify-center">
+      <img src="assets/images/logo-section-6.png" alt="Hammad Studio" class="h-6 w-auto object-contain mb-1 opacity-90" />
+      <p>© 2026 Hammad Studio. All rights reserved.</p>
+    </footer>
+
+    <!-- STICKY BOTTOM THUMB BAR (Mulai Rp499rb | WhatsApp) -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 flex justify-center pointer-events-none p-2.5">
+      <div class="w-full max-w-[440px] pointer-events-auto">
+        <a href="#" data-wa="floating" class="w-full py-2.5 px-4 rounded-2xl bg-lime hover:bg-limeHover text-navy font-black text-xs shadow-lime-glow flex items-center justify-between active:scale-98 transition-all border border-navy/10">
+          <span class="text-[11px] font-black text-navy tracking-tight">Mulai Rp499rb</span>
+          <span class="flex items-center gap-1.5 bg-navy text-lime px-3 py-1 rounded-xl text-xs font-black">
+            <i data-lucide="message-circle" class="w-3.5 h-3.5 text-lime"></i>
+            <span>WhatsApp</span>
+          </span>
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- SCRIPT -->
+  <script>
+    // ==========================================
+    // ⚙️ KONFIGURASI WHATSAPP RESMI HAMMAD STUDIO
+    // ==========================================
+    const WA_CONFIG = {
+      phone: "6285199391215", // +62 851-9939-1215
+      messages: {
+        nav: "Halo Hammad Studio, saya mau tanya-tanya seputar pembuatan website.",
+        hero: "Halo Hammad Studio, saya mau konsultasi pembuatan website untuk bisnis saya.",
+        hero_image: "Halo Hammad Studio, saya ingin konsultasi atau mau bikin website untuk bisnis saya.",
+        portfolio: "Halo Hammad Studio, saya tertarik melihat contoh portfolio website dan ingin konsultasi untuk bisnis saya.",
+        promo: "Halo Hammad Studio, saya tertarik paket website mulai Rp499.000 yang sudah include domain .COM.",
+        final: "Halo Hammad Studio, saya mau konsultasi rekomendasi website yang cocok untuk bisnis saya.",
+        floating: "Halo Hammad Studio, saya mau konsultasi pembuatan website bisnis."
+      }
+    };
+
+    lucide.createIcons();
+
+    // Direct WhatsApp Opener with Ads Tracking
+    function openWhatsApp(type = 'hero') {
+      const baseText = WA_CONFIG.messages[type] || WA_CONFIG.messages.hero;
+      const encodedText = encodeURIComponent(baseText);
+      const url = `https://wa.me/${WA_CONFIG.phone}?text=${encodedText}`;
+
+      if (typeof fbq === 'function') {
+        fbq('track', 'Contact', { content_name: type });
+      }
+      if (typeof gtag === 'function') {
+        gtag('event', 'generate_lead', {
+          event_category: 'WhatsApp',
+          event_label: type
+        });
+      }
+
+      window.open(url, '_blank');
+    }
+
+    // ==========================================
+    // 🎠 HERO CAROUSEL TOUCH & AUTOSLIDE ENGINE
+    // ==========================================
+    let currentHeroSlide = 0;
+    const totalHeroSlides = 5;
+    let heroAutoSlideInterval = null;
+
+    function goToHeroSlide(index) {
+      if (index < 0) index = totalHeroSlides - 1;
+      if (index >= totalHeroSlides) index = 0;
+      currentHeroSlide = index;
+
+      const track = document.getElementById('heroSlideTrack');
+      if (track) {
+        track.style.transform = `translateX(-${currentHeroSlide * 100}%)`;
+      }
+
+      // Update Dot Indicators
+      document.querySelectorAll('.hero-slider-dot').forEach((dot, idx) => {
+        if (idx === currentHeroSlide) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-cobalt ring-2 ring-cobalt/30 transition-all hero-slider-dot';
+        } else {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-slate-300 hover:bg-slate-400 transition-all hero-slider-dot';
+        }
+      });
+
+      resetHeroAutoSlide();
+    }
+
+    function startHeroAutoSlide() {
+      if (heroAutoSlideInterval) clearInterval(heroAutoSlideInterval);
+      heroAutoSlideInterval = setInterval(() => {
+        goToHeroSlide(currentHeroSlide + 1);
+      }, 3500);
+    }
+
+    function resetHeroAutoSlide() {
+      clearInterval(heroAutoSlideInterval);
+      startHeroAutoSlide();
+    }
+
+    // Initialize Touch & Swipe Gestures
+    document.addEventListener('DOMContentLoaded', () => {
+      startHeroAutoSlide();
+
+      // Data WA click triggers
+      document.querySelectorAll('[data-wa]').forEach(button => {
+        button.addEventListener('click', (e) => {
+          e.preventDefault();
+          const waType = button.getAttribute('data-wa');
+          openWhatsApp(waType);
+        });
+      });
+
+      // Touch swipe support for Hero Slider
+      const sliderEl = document.getElementById('heroSliderTrackContainer');
+      if (sliderEl) {
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        sliderEl.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        sliderEl.addEventListener('touchend', (e) => {
+          touchEndX = e.changedTouches[0].screenX;
+          const diffX = touchStartX - touchEndX;
+          if (Math.abs(diffX) > 40) {
+            e.stopPropagation(); // Mencegah trigger click WA jika berniat swipe
+            if (diffX > 0) {
+              goToHeroSlide(currentHeroSlide + 1); // Swipe Left -> Next
+            } else {
+              goToHeroSlide(currentHeroSlide - 1); // Swipe Right -> Prev
+            }
+          }
+        }, { passive: true });
+      }
+    });
+  </script>
+</body>
+</html>
